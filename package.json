@@ -1,7 +1,17 @@
 {
   "name": "war-master-lab",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
+  "description": "Mesure de loudness et de crête vraie pour le mastering (ITU-R BS.1770, EBU R 128).",
+  "bin": {
+    "war-master-lab": "bin/war-master-lab.mjs"
+  },
+  "exports": {
+    ".": "./src/measure.mjs",
+    "./loudness": "./src/loudness.mjs",
+    "./wav": "./src/wav.mjs"
+  },
   "scripts": {
     "test": "node --test tests/*.test.mjs"
   },
